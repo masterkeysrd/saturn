@@ -51,7 +51,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build \
       ./cmd/saturn
 
 # --- Stage 3: Minimal Production Runtime ---
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="Saturn" \
       org.opencontainers.image.description="Saturn personal Life Operating System (Life OS)" \
